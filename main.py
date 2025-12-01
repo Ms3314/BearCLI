@@ -1,8 +1,8 @@
 # we need to create a Cli tool 
 import os
 from termcolor import colored
-from ai import startServer
-from linux import runLinuxCommands
+from app.ai import startServer
+from app.linux import runLinuxCommands
 
 def printBear():
     print("""

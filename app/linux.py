@@ -1,7 +1,6 @@
-from ai import startServer
+from .ai import startServer
 from termcolor import colored
 import os
-from termcolor import colored
 def runLinuxCommands():
     while True:
         current_working_directory = os.getcwd()

@@ -1,6 +1,6 @@
 import json
-from prompts import SYSTEM_PROMPT
-from methoods import *
+from prompts.prompts import SYSTEM_PROMPT
+from .methoods import *
 from termcolor import colored
 # this agent has the ability to ask queries from the users so that it can think and understand user perspective 
 # it can take usersGithub account 
