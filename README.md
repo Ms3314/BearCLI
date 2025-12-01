@@ -1,4 +1,4 @@
-# 😼 Introducing Bear CLI: Agentic Cooder v-0.0001 
+# 😼 Introducing BearCLI: Agentic Cooder v-0.0001 
 
 
 **The Ultimate Coding Assistant with Agentic Behaviors**
